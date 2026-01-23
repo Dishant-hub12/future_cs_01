@@ -1,0 +1,46 @@
+# Security Testing Report
+
+## 1. Introduction
+This report documents the web application security testing conducted as part of
+Future Interns Cyber Security Task 1.
+
+## 2. Target Application
+- Test Website: http://testphp.vulnweb.com
+- Purpose: Vulnerability testing practice
+
+## 3. Tools Used
+- OWASP ZAP 2.17.0
+
+## 4. Methodology
+- Manual exploration of the application
+- Automated active scanning using OWASP ZAP
+- Analysis of identified alerts
+
+## 5. Vulnerabilities Identified
+
+### 5.1 SQL Injection
+- Risk Level: High
+- Description: User input is directly used in SQL queries without validation.
+- Impact: Database access, data leakage, authentication bypass.
+- Mitigation:
+  - Use prepared statements
+  - Input validation
+
+### 5.2 Cross-Site Scripting (XSS)
+- Risk Level: Medium
+- Description: User input is reflected without sanitization.
+- Impact: Session hijacking, malicious script execution.
+- Mitigation:
+  - Input sanitization
+  - Output encoding
+
+### 5.3 Authentication Issues
+- Risk Level: Medium
+- Description: Weak authentication controls observed.
+- Mitigation:
+  - Strong password policies
+  - Login rate limiting
+
+## 6. Conclusion
+The application contains multiple security vulnerabilities that could be exploited
+by attackers. Proper security controls must be implemented.
