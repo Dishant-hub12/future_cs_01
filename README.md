@@ -4,10 +4,8 @@
 To understand basic web security concepts and implement them using a simple project.
 
 ## Tools Used
-- HTML
-- Basic Web Security Concepts
-- GitHub
-
+- OWASP
+  
 ## What I Learned
 - How vulnerabilities work
 - Importance of web security
